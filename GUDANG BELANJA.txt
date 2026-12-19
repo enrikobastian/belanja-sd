@@ -1,10 +1,10 @@
-GUDANG BELANJA | update 2026-12-20 01:14:01
-11 folder berisi data | 11000 wallet | 109 aksi tercatat | 66 sukses
+GUDANG BELANJA | update 2026-12-20 01:34:00
+11 folder berisi data | 11000 wallet | 110 aksi tercatat | 66 sukses
 satu tautan untuk semua folder; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder      wallet    aksi  sukses  tautan
-belanja1      1000     109      66  https://github.com/enrikobastian/belanja-sd/blob/main/belanja1/BELANJA1.txt
+belanja1      1000     110      66  https://github.com/enrikobastian/belanja-sd/blob/main/belanja1/BELANJA1.txt
 belanja2      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja2/BELANJA2.txt
 belanja3      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja3/BELANJA3.txt
 belanja4      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja4/BELANJA4.txt
@@ -17,6 +17,7 @@ belanja10     1000       0       0  https://github.com/enrikobastian/belanja-sd/
 belanja11     1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja11/BELANJA11.txt
 
 === KARTU TERAKHIR (15, dengan sumber folder) ===
+  12-20 01:33  penolesudyati           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
   12-20 01:13  nyankoleheryanto        [GAGAL]  FAUCET SIBUK  | sumber: belanja1
   12-20 01:11  nyankoleheryanto        [SUKSES]  0.51 FLOP  | sumber: belanja1
   12-20 00:52  kaohsiungjesika         [GAGAL]  BELUM CAIR - lihat respon  | sumber: belanja1
@@ -31,4 +32,3 @@ belanja11     1000       0       0  https://github.com/enrikobastian/belanja-sd/
   12-19 07:24  svetlanarallia          [SUKSES]  0.51 FLOP  | sumber: belanja1
   12-19 07:21  hartnettnomasonto       [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
   12-19 07:19  gilbertmahdiev          [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
-  12-19 06:57  macartbudaqli           [SUKSES]  0.51 FLOP  | sumber: belanja1

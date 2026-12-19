@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-20 01:14:35
-hari ini: sukses 1 | gagal 0 | belum diverifikasi 0 | ke miner 0.51 | grant 0.00 | fee hangus ±0.00
+BELANJA1 | update 2026-12-20 01:34:49
+hari ini: sukses 1 | gagal 1 | belum diverifikasi 0 | ke miner 0.51 | grant 0.00 | fee hangus ±1.53
 claim tanpa spend hari ini: 0
 satu kartu = satu akun | urut aktivitas terbaru | SUKSES = FLOPScan menyatakan PAID
 
@@ -32,6 +32,7 @@ deividassankuru          5.00      0   3.47    -1.53    0/1    BONCOS
 veyslliiliyah            5.00      0   3.47    -1.53    0/1    BONCOS
 gilbertmahdiev           5.00      0   3.47    -1.53    0/1    BONCOS
 shrqybrantley            5.00      0   3.47    -1.53    0/1    BONCOS
+penolesudyati            5.00      0   3.47    -1.53    0/1    BONCOS
 barkahsalumets           5.00      0   3.47    -1.53    0/1    BONCOS
 bhainingivalds           5.00      0   3.47    -1.53    0/1    BONCOS
 likilahuttunen           5.00      0   2.89    -2.11    0/1    BONCOS
@@ -43,9 +44,21 @@ guntaivrhovec            5.00      0   2.81    -2.19    0/1    BONCOS
 mhmdmynnodanga           5.00      0   2.80    -2.20    0/1    BONCOS
 jadidaoktovius           5.00      0   2.80    -2.20    0/1    BONCOS
 hartnettnomasonto        5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +96.58 FLOP
+total selisih akun yang sudah selesai: +95.05 FLOP
 
 --- 2026-12-20 ----------------------------------------
+
+#39  12-20 01:15  penolesudyati  [GAGAL]
+  wallet : 5DaY8L7qB5...rwBX4m
+  aksi   : spend
+  miner  : miner08.omoide33.com
+  model  : qwen/qwen3-14b
+  hasil  : gagal setelah 18 menit 31 detik
+  biaya  : bayar 1.80 FLOP | fee hangus ±1.53 FLOP
+  saldo  : 5.00 -> 3.47 FLOP
+  channel: belum terbaca / -
+  tautan : https://testnet.flopscan.io/api/compute-channels/0x3a4d450de7afa0d126f00e8faf377c148b57bd7429a707eae0b5517850e6fc76
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #38  12-20 00:53  nyankoleheryanto  [SUKSES]
   wallet : 5F7PgtydDR...ofHuBd

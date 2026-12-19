@@ -1,0 +1,36 @@
+waktu: 2026-12-20 01:15:07 | hasil: gagal | durasi: 1117s
+
+[G1:003/43] penolesudyati
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:003/43] penolesudyati  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:003/43] penolesudyati  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5DaY8L7qB5...rwBX4m
+  S1 spend \ 01:16:10 | menjalankan S1 spend | 59s                                                                                         | Balance: 5.000000 FLOP (available)
+      | Network fees right now: ~0.8464 FLOP to open a channel (every session), ~1.3562 FLOP more for the refund if a session fails (on top of the payment).
+      | Read 283 miner endpoints from GitHub.
+      | Checking 284 miners (FLOPScan, endpoint, chain capacity); this can take 1–2 minutes...
+      | FLOPScan is not answering; using its last 30 minutes of cache, and miners without data are not paid.
+      | [1] miner08.omoide33.com · qwen/qwen3-14b · paying 1.8043 FLOP
+      | Prompt: How does a solar panel make electricity? Explain briefly.
+      | … 1 min; channel: waiting for the miner's acknowledgement (block 1649387)
+      | … 2 min; channel: waiting for the miner's acknowledgement (block 1649435)
+      | … 3 min; channel: waiting for the miner's acknowledgement (block 1649485)
+      | … 4 min; channel: waiting for the miner's acknowledgement (block 1649530)
+      | … 5 min; channel: waiting for the miner's acknowledgement (block 1649569)
+      | … 6 min; channel: waiting for the miner's acknowledgement (block 1649625)
+      | … 9 min; channel: waiting for the miner's acknowledgement (block 1649765)
+  S1 spend \ 01:32:11 | menunggu jeda | 1020s                                                                                              | … 12 min; channel: waiting for the miner's acknowledgement (block 1649914)
+  S1 spend | 01:33:40 | menunggu jeda | 1109s                                                                                              | [1] Session failed: miner acknowledgement timed out (channel 0x3a4d450de7afa0d126f00e8faf377c148b57bd7429a707eae0b5517850e6fc76)
+      | SDK recovery: FORCE_OPEN_EXPIRED (confirmed)
+  S1 spend / 01:33:41 | channel kompute | 1110s                                                                                            | miner08.omoide33.com did not acknowledge the channel; it is skipped for 6 hours.
+      | Channel journaled: 0x3a4d450de7afa0d126f00e8faf377c148b57bd7429a707eae0b5517850e6fc76
+      | Channel closed; nothing left locked.
+      | Summary: 0 sessions done, 1 failed. Spent: 0.0000 FLOP. Network fees: ~1.5303 FLOP. Balance: 5.0000 → 3.4696 FLOP.
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=0 dikembalikan=1 menunggu=0 terkunci=0
+  > SPEND REFUND (1111s) | SESI DI-REFUND - jaringan tidak bayar -> RETRY
