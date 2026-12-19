@@ -1,0 +1,56 @@
+waktu: 2026-12-19 23:59:56 | hasil: gagal | durasi: 3138s
+
+[G1:001/43] kaohsiungjesika
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/43] kaohsiungjesika  ST2 PUNYA tier=T1 saldo=10.269420355370801 | saldo 10.269 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/43] kaohsiungjesika  SPEND budget=6.0 per=2.0 max=3.0 n=3
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5DvPda2Qk5...ncL14J
+      | Balance: 10.269420 FLOP (available)
+  S1 spend / 00:00:24 | menjalankan S1 spend | 28s                                                                                                 | Network fees right now: ~0.8464 FLOP to open a channel (every session), ~1.3562 FLOP more for the refund if a session fails (on top of the payment).
+      | Read 283 miner endpoints from GitHub.
+      | Checking 284 miners (FLOPScan, endpoint, chain capacity); this can take 1–2 minutes...
+      | (The connection to the FLOP network dropped; the tool reconnects by itself)
+      | FLOPScan is not answering; using its last 30 minutes of cache, and miners without data are not paid.
+      | [1] edge-24.f.tensormesh.app · qwen/qwen3-14b · paying 2.0000 FLOP
+      | Prompt: How does a solar panel make electricity? Explain briefly.
+      | … 1 min; channel: waiting for the miner's acknowledgement (block 1646234)
+      | [1] Session failed: direct session failed; on-chain recovery failed (channel 0x0766ddfcd7a787fdba2280d8e38e4b0299680220ca4dfc272b7e4a5a3b6bdc2b)
+      | SDK recovery: UNCLASSIFIED (unknown)
+      | Channel journaled: 0x0766ddfcd7a787fdba2280d8e38e4b0299680220ca4dfc272b7e4a5a3b6bdc2b
+      | Network error: WebSocket is not connected (retrying)
+  S1 spend / 00:08:11 | channel kompute | 495s
+  S1 spend \ 00:10:17 | menunggu jeda | 621s
+      | Waiting to refund: block 1646475 / 1647418 (~19 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1646575 / 1647729 (~23 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1646652 / 1647729 (~21 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1646729 / 1647729 (~20 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1646813 / 1647729 (~18 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1646907 / 1647729 (~16 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1646995 / 1647729 (~15 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647082 / 1647729 (~13 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647172 / 1647729 (~11 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647242 / 1647729 (~10 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647314 / 1647729 (~9 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647407 / 1647729 (~7 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647484 / 1647729 (~5 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647565 / 1647729 (~4 min). Keep this open; if you close it, run recover later.
+      | Waiting to refund: block 1647642 / 1647729 (~2 min). Keep this open; if you close it, run recover later.
+      | Refunded: 2.0000 FLOP (tx 0x2f5251d7bf02215103717be92bc24fb787885da0c846bc1d560dd15c3e26fce2)
+      | Checking 283 miners (FLOPScan, endpoint, chain capacity); this can take 1–2 minutes...
+      | FLOPScan is not answering; using its last 30 minutes of cache, and miners without data are not paid.
+      | [2] edge-12.f.tensormesh.app · qwen/qwen3-14b · paying 2.0000 FLOP
+      | Prompt: What is a blockchain? Explain in two sentences.
+  S1 spend - 00:48:01 | di-refund | 2885s                                                                                                  | … 1 min; channel: waiting for the miner's acknowledgement (block 1647937)
+      | … 2 min; channel: waiting for the miner's acknowledgement (block 1647977)
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      masih terkunci -> recover
+  S1 recover \ 00:51:54 | menjalankan S1 recover | 116s                                                                                    | Connecting: wss://testnet.flop.network
+      | Wallet: 5DvPda2Qk5...ncL14J
+      | 0xace7a51833b0603d4a50955336fe92eec3ed2f8e2be3436b9b702d096f95e6bf (prepared): waiting (block 1649265)
+      channel: dibayar=0 dikembalikan=1 menunggu=0 terkunci=1
+  > SPEND TIMEOUT (3001s) | BELUM CAIR - lihat respon -> RETRY
