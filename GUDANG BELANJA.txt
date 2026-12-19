@@ -1,0 +1,34 @@
+GUDANG BELANJA | update 2026-12-19 18:51:58
+11 folder berisi data | 11000 wallet | 106 aksi tercatat | 65 sukses
+satu tautan untuk semua folder; rincian ada di file masing-masing folder
+
+=== RINGKAS PER FOLDER ===
+folder      wallet    aksi  sukses  tautan
+belanja1      1000     106      65  https://github.com/enrikobastian/belanja-sd/blob/main/belanja1/BELANJA1.txt
+belanja2      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja2/BELANJA2.txt
+belanja3      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja3/BELANJA3.txt
+belanja4      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja4/BELANJA4.txt
+belanja5      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja5/BELANJA5.txt
+belanja6      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja6/BELANJA6.txt
+belanja7      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja7/BELANJA7.txt
+belanja8      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja8/BELANJA8.txt
+belanja9      1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja9/BELANJA9.txt
+belanja10     1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja10/BELANJA10.txt
+belanja11     1000       0       0  https://github.com/enrikobastian/belanja-sd/blob/main/belanja11/BELANJA11.txt
+
+=== KARTU TERAKHIR (15, dengan sumber folder) ===
+  12-19 08:42  guntaivrhovec           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 08:30  pirriyamwinzi           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 08:28  wirafedtheokleia        [GAGAL]  BELUM CAIR - lihat respon  | sumber: belanja1
+  12-19 08:27  wirafedtheokleia        [GAGAL]  BELUM CAIR - lihat respon  | sumber: belanja1
+  12-19 08:25  jadidaoktovius          [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:54  bontokdoibhilin         [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 07:44  daniquewaritai          [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:44  ioneliasouthland        [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:24  svetlanarallia          [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 07:21  hartnettnomasonto       [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:19  gilbertmahdiev          [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 06:57  macartbudaqli           [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 06:41  thomakouremun           [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 06:38  ilariesbarbaro          [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 06:21  agaliotesvelandia       [SUKSES]  0.51 FLOP  | sumber: belanja1

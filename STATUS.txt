@@ -1,0 +1,54 @@
+STATUS | update 2026-12-19 18:52:39 | dikirim tiap 2 menit
+Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
+
+SEDANG DIKERJAKAN: 31 akun
+  folder    wallet                 aksi    menit  channel
+  faucet2   rnyjitlikum            claim      19  -
+  faucet2   gianglittleton         claim      19  -
+  faucet2   fiannaigharnthor       claim      19  -
+  faucet1   gilbertmahdiev         claim      16  -
+  faucet2   pirotskimalave         claim      14  -
+  faucet2   gladysmatumbi          claim      14  -
+  faucet1   bhainingivalds         claim      10  -
+  faucet2   mackleruijs            claim      10  -
+  faucet2   kmbojasilayeva         claim       9  -
+  faucet1   kaidenubaghara         claim       8  -
+  faucet2   ngarlamilicic          claim       8  -
+  faucet2   vigfusyarowilca        claim       8  -
+  faucet2   ddaahgnowni            claim       6  -
+  faucet2   kwenenginancli         claim       6  -
+  faucet1   deividassankuru        claim       6  -
+  faucet2   spueukamene            claim       6  -
+  faucet1   nyankoleheryanto       claim       6  -
+  faucet1   federacijaorlena       claim       4  -
+  faucet2   dibberthomsinh         claim       4  -
+  faucet2   arammbalenoir          claim       2  -
+  faucet2   aaleeibaraki           claim       2  -
+  faucet1   barkahsalumets         claim       2  -
+  faucet1   zenagrizzo             claim       1  -
+  faucet1   fuzaylovmubarak        claim       0  -
+  faucet1   kucerafabrizia         claim       0  -
+  faucet1   wellensboikin          claim       0  -
+  faucet2   brynjolfsmetrides      claim       0  -
+  faucet2   talparokhmkrib         claim       0  -
+  faucet2   sepedaheathcote        claim       0  -
+  faucet1   wynantsmunsee          claim       0  -
+  faucet1   shrqybrantley          claim       0  -
+
+CHANNEL (diperiksa 10:19:51)
+  wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
+
+BOT HIDUP
+  bot              jumlah  menit
+  monitor               2     19
+  worker               40     19
+
+HASIL TERAKHIR
+  08:42:49  guntaivrhovec          spend   GAGAL
+  08:30:00  pirriyamwinzi          spend   GAGAL
+  08:28:37  wirafedtheokleia       spend   GAGAL
+  08:27:29  wirafedtheokleia       spend   GAGAL
+  08:25:55  jadidaoktovius         spend   GAGAL
+  07:54:06  bontokdoibhilin        spend   OK
+  07:44:59  daniquewaritai         spend   GAGAL
+  07:44:28  ioneliasouthland       spend   GAGAL
