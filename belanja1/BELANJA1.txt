@@ -1,4 +1,4 @@
-BELANJA1 | update 2026-12-20 01:34:49
+BELANJA1 | update 2026-12-20 17:02:48
 hari ini: sukses 1 | gagal 1 | belum diverifikasi 0 | ke miner 0.51 | grant 0.00 | fee hangus ±1.53
 claim tanpa spend hari ini: 0
 satu kartu = satu akun | urut aktivitas terbaru | SUKSES = FLOPScan menyatakan PAID
@@ -20,6 +20,7 @@ svetlanarallia           5.00      0  13.55    +8.55    1/0    PROFIT
 sarvarkandahar           5.00      0  13.44    +8.44    1/0    PROFIT
 veracruzsbuhi            5.00     10  13.05    +8.05    1/0    PROFIT
 tilinnnuvn               5.00      0  12.17    +7.17    1/0    PROFIT
+gilbertmahdiev           5.00      0  12.03    +7.03    0/1    PROFIT
 nyankoleheryanto         5.00      0  11.61    +6.61    1/1    PROFIT
 kaohsiungjesika          5.00     10   5.22    +0.22    1/2    BELUM SELESAI
 wirafedtheokleia         5.00      0   5.00    +0.00    0/2    BONCOS
@@ -30,7 +31,6 @@ daniquewaritai           5.00      0   3.47    -1.53    0/1    BONCOS
 alajajyanurban           5.00      0   3.47    -1.53    0/1    BONCOS
 deividassankuru          5.00      0   3.47    -1.53    0/1    BONCOS
 veyslliiliyah            5.00      0   3.47    -1.53    0/1    BONCOS
-gilbertmahdiev           5.00      0   3.47    -1.53    0/1    BONCOS
 shrqybrantley            5.00      0   3.47    -1.53    0/1    BONCOS
 penolesudyati            5.00      0   3.47    -1.53    0/1    BONCOS
 barkahsalumets           5.00      0   3.47    -1.53    0/1    BONCOS
@@ -44,7 +44,7 @@ guntaivrhovec            5.00      0   2.81    -2.19    0/1    BONCOS
 mhmdmynnodanga           5.00      0   2.80    -2.20    0/1    BONCOS
 jadidaoktovius           5.00      0   2.80    -2.20    0/1    BONCOS
 hartnettnomasonto        5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +95.05 FLOP
+total selisih akun yang sudah selesai: +103.60 FLOP
 
 --- 2026-12-20 ----------------------------------------
 
